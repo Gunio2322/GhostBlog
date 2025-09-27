@@ -1,0 +1,58 @@
+{
+  "name": "ghost-blog-ssr",
+  "version": "1.0.0",
+  "description": "React SSR Blog z Ghost CMS",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --exec babel-node src/server.js",
+    "build": "webpack --mode production",
+    "build:client": "webpack --config webpack.client.js --mode production",
+    "build:server": "webpack --config webpack.server.js --mode production",
+    "start": "node dist/server.js",
+    "watch": "webpack --watch --mode development"
+  },
+  "keywords": [
+    "react",
+    "ssr",
+    "ghost",
+    "blog",
+    "webpack",
+    "babel"
+  ],
+  "author": "GhostBlog Developer",
+  "license": "MIT",
+  "dependencies": {
+    "@tryghost/admin-api": "^1.13.9",
+    "@tryghost/content-api": "^1.11.21",
+    "axios": "^1.3.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-helmet": "^6.1.0",
+    "react-router-dom": "^6.8.1"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.21.0",
+    "@babel/core": "^7.21.3",
+    "@babel/node": "^7.20.7",
+    "@babel/preset-env": "^7.20.2",
+    "@babel/preset-react": "^7.18.6",
+    "babel-loader": "^9.1.2",
+    "babel-plugin-transform-require-ignore": "^0.1.1",
+    "css-loader": "^6.7.3",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.5.0",
+    "mini-css-extract-plugin": "^2.7.2",
+    "nodemon": "^2.0.20",
+    "null-loader": "^4.0.1",
+    "path": "^0.12.7",
+    "style-loader": "^3.3.2",
+    "url-loader": "^4.1.1",
+    "webpack": "^5.76.2",
+    "webpack-cli": "^5.0.1",
+    "webpack-node-externals": "^3.0.0"
+  }
+}
